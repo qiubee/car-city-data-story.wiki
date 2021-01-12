@@ -39,3 +39,9 @@ Hierna ben ik begonnen met het opslaan van de optie die de gebruiker heeft gesel
 ## Maandag
 
 Geprobeerd de kaart selectie correct the laten updaten, want dat doet het niet als LocalStorage aan staat. Rare bug waar de selectie van beide hetzelfde wordt. Dit ligt ergens aan het selecteren van de selectie en opslaan in LocalStorage. Ook wordt de kaart niet correct geupdate. De provincie die geselecteerd is wordt wel gefilterd maar niet correct op de kaart weergegeven en ook de kleuren kloppen niet.
+
+## Dinsdag
+
+Vandaag de bugs gefixt. Nu worden de selecties correct opgeslagen in LocalStorage. Ook de rare bug dat ze beide hetzelfde is opgelost. Daarnaast wordt nu ook de kaart correct geupdate. Wel is het zo dat bij het selecteren van een andere provincie de kaart opnieuw wordt gerenderd. Daarbij wordt de oude vormen verwijderd. Als ik dat niet doe denkt het dat alleen de data geupdate wordt, terwijl de hele gemeente en provincie anders is. Ook wordt nu de correcte kleur getoond die correspondeert met de data.
+
+Nu ik dit gedaan heb, is het enige dat nog moet worden toegevoegd het inzoomen als er een provincie wordt gekozen. Nu kun je bijna niet de gemeenten zien per provincie. Dit ga ik later nog toevoegen.

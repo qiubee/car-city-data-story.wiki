@@ -45,3 +45,7 @@ Geprobeerd de kaart selectie correct the laten updaten, want dat doet het niet a
 Vandaag de bugs gefixt. Nu worden de selecties correct opgeslagen in LocalStorage. Ook de rare bug dat ze beide hetzelfde zijn is opgelost. Daarnaast wordt nu ook de kaart correct geupdate. Wel is het zo dat bij het selecteren van een andere provincie de kaart opnieuw wordt gerenderd. Daarbij wordt de oude vormen verwijderd. Als ik dat niet doe denkt het dat alleen de data geupdate wordt, terwijl de hele gemeente en provincie anders is. Ook wordt nu de correcte kleur getoond die correspondeert met de data.
 
 Nu ik dit gedaan heb, is het enige dat nog moet worden toegevoegd het inzoomen als er een provincie wordt gekozen. Nu kun je bijna niet de gemeenten zien per provincie. Dit ga ik later nog toevoegen.
+
+## Woensdag
+
+Vandaag de zoom functie gemaakt. Als je nu een provincie kiest, zoomt het automatisch naar de provincie. Ook heb ik de kleuren verandert van de gemeentegrenzen en de gemeenten waar geen data van beschikbaar is, waardoor het nu makkelijker te onderscheiden is.

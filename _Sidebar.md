@@ -4,6 +4,6 @@
 * [Research](Research)
 * [Concept](Concept)
 * [Frameworks](frameworks)
-* [Creating a Vue app](Creating-a-vue-app)
+* [Creating with Vue](Creating-with-Vue)
 * [Integrating D3 with Vue](Integrating-d3-with-vue)
 * [Logbook](Logbook)

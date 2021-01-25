@@ -288,7 +288,7 @@ export default {
 </style>
 ```
 
-To let Vue know how to interpret a markdown file you have to add a loader. This will look for any markdown file and convert it to text. I used the raw-loader to convert the markdown to plain text. This way I can use it in the Markdown component. You have to add the loader inside the *vue.config.js* file.
+To let Vue know how to interpret a markdown file you have to add a loader. This will look for any markdown file and convert it to text. I used the raw-loader to convert the markdown to plain text. You have to add the loader inside the *vue.config.js* file for it to work.Now I could import markdown and add it to the Markdown component.
 
 **vue.config.js**:
 

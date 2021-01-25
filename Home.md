@@ -6,6 +6,6 @@ Wiki with articles about the process of creating a data story with Vue.js and D3
 * [Research](Research)
 * [Concept](Concept)
 * [Frameworks](frameworks)
-* [Creating a Vue app](Creating-a-vue-app)
-* [Integrating D3 with Vue](Integrating-d3-with-vue)
+* [Creating an app with Vue](Creating-an-app-with-vue)
+* [Integrating D3 in Vue](Integrating-d3-in-vue)
 * [Logbook](Logbook)

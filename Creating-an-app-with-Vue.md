@@ -1,5 +1,3 @@
-# Creating an app with Vue
-
 **Vue** is a framework for building applications on the web. It's among the most popular frameworks currently. There are more frameworks available that do the same but have their own implementation. The most popular frameworks at this time of writing are:
 
 * React

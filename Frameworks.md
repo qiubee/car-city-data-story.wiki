@@ -1,5 +1,3 @@
-# Frameworks
-
 A framework is simply put a pre-build structure where you can built your own application on top of. In the case of web development its a structure where you can handle user interaction and the data-flow more easily. The option to use a framework can depend on the scale of the application or the complexity of the application.
 
 There are different kinds of frameworks. Each having their own implementation and design philosophy of how to use the framework. It differs from using individual libraries. With a library you call code that solves a specific problem or helps you to more easily use a specific method, while a framework provides a foundation to built upon and handles the more broad issues that come with it.

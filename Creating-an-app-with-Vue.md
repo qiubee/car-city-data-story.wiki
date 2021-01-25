@@ -4,7 +4,7 @@
 * Svelte
 * Vue
 
-My choice for using Vue is mainly because of the size of the community and the good documentation it provides. Due to a new big release of the Vue framework, version 3.x.x, it was quite confusing to learn the correct way about how to use the framework, because the documentation was not complete. But eventually I understood the basics of the framework.
+My choice for using Vue is mainly because of the size of the community and the good documentation it provides. Due to a new big release of the Vue framework, version 3.x.x, it was quite confusing to learn the correct way of how to use the framework, because the documentation was not complete. But eventually I understood the basics of the framework.
 
 In the next paragraphs I explain how the Vue framework works and how I used Vue to create my app.
 
